@@ -1,183 +1,129 @@
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body {
-    font-family: 'Poppins', sans-serif;
-    color: #222;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 8%;
-}
-nav h2 span {
-    color: #f15b3a;
-}
-
-.links {
-    display: flex;
-    gap: 30px;
+@font-face {
+    font-family: AlfaSlabOne;
+    src: url(font/AlfaSlabOne-Regular.ttf);
 }
 
 a {
     text-decoration: none;
-    color: #222;
+    text-decoration: dotted;
 }
 
-a:hover {
-    color: #f15b3a;
+
+h1 {
+    font-family: AlfaSlabOne;
 }
 
-button {
-    padding: 12px 22px;
-    background: #f15b3a;
+h2>span {
+    color: blue;
+    font-size: 50px;
+    text-shadow: 2px;
+}
+
+p {
+    font-size: bold;
+     font-style: italic;
+    font-style: normal;
+    font-style: oblique; 
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+}
+
+#lorem {
+    color: rgb(3, 105, 16);
+    line-height: 50px;
+    word-spacing: 20px;
+    letter-spacing: 9px;
+    text-align: justify;
+}
+
+.ipsum {
+    background-color: black;
+    font-style: oblique;
+    text-transform: lowercase;
+}
+
+.feildt {
+     text-align: center;
+    width: 15%;
+    min-height: 220px;
+    background-color: black;
+   
+}
+
+
+
+
+.btn {
+    background-color: red;
     color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
     border: none;
-    cursor: pointer;
-    border-radius: 5px;
+    outline: 1px solid green;
+    border: 1px solid yellow;
+
 }
 
-button:hover {
-    background: #222;
+.btn:hover {
+    background-color: green;
+    color: yellow;
+    padding: 5px 10px;
 }
+ 
+.btn:focus {
+    border: 2px solid green;
+    outline: none;
+} */
 
-/* Hero Section */
-.hero {
-    text-align: center;
-    padding: 100px 15px;
-    background: #f5f1e9;
-}
+ input:focus {
+    border: 1px solid red;
+    outline: none;
+} */
 
-.hero h1 {
-    font-size: 55px;
-    margin: 20px 0;
-}
+ .child:last-child {
+    color: red;
+} */
 
-.hero .desc {
-    margin: 20px 0;
-    color: #666;
+ .child:nth-child(3){
+    color: red;
 }
-.work {
-    padding: 70px 8%;
-}
+.child:nth-child(2){
+    color: red;
+} 
 
-.work h2, .services h2 {
-    margin-bottom: 30px;
-    font-size: 32px;
+table , tr ,th,td {
+    border: 1px solid red;
+    border-collapse: collapse;
 }
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-
-.card {
-    overflow: hidden;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.card img {
-    width: 100%;
-    height: 260px;
-    object-fit: cover;
-    transition: 0.4s;
-}
-
-.card:hover img {
-    transform: scale(1.05);
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-.card h3 {
-    margin-top: 12px;
-}
-
-.card p {
-    color: #777;
-    font-size: 14px;
-}
-
-/* Services Grid */
-.services {
-    background: #f5f1e9;
-    padding: 70px 8%;
-}
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.service-grid div {
-    background: white;
-    padding: 30px;
-    transition: 0.3s;
-}
-
-.service-grid div:hover {
-    background: #f15b3a;
+tr:nth-child(2n) {
+    background-color: black;
     color: white;
-    transform: translateY(-5px);
+}
+ tr:nth-child(even) {
+    background-color: rgb(221, 218, 218);
+    color: black;
+} */
+
+
+div:has(#h1tag) {
+    color: blue;
+} */
+
+ .students:has(.fail){
+    color: red;
+} */
+ 
+h1::first-letter{
+    color: red;
+    width: 40px;
+    height: 40px;
 }
 
-.service-grid i {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
+h1::first-line {
+    color: blue;
+} 
 
-/* Pseudo Elements */
-.work h2::after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 4px;
-    background: #f15b3a;
-    margin-top: 10px;
-}
-
-.card:first-child h3 {
-    color: #f15b3a;
-}
-
-/* Footer */
-footer {
-    background: #222;
-    color: white;
-    text-align: center;
-    padding: 50px 15px;
-}
-
-/* Responsive */
-@media (max-width: 700px) {
-    nav {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .links {
-        gap: 12px;
-    }
-
-    .hero h1 {
-        font-size: 35px;
-    }
-
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .service-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+a:visited {
+    color: green;
 }
